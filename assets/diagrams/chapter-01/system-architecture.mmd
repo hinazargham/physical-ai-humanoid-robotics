@@ -1,0 +1,22 @@
+graph TD
+    subgraph Perception
+        P1[Cameras<br/>LiDAR<br/>IMU] --> P2[Sensor Fusion<br/>& Processing]
+    end
+
+    subgraph Planning
+        P2 --> PL1[World Model<br/>Representation]
+        PL1 --> PL2[Decision Making<br/>& Goal Selection]
+        PL2 --> PL3[Motion Planning<br/>& Trajectory]
+    end
+
+    subgraph Action
+        PL3 --> A1[Motor Control<br/>Signals]
+        A1 --> A2[Actuators<br/>Joints/Effectors]
+        A2 --> A3[Physical<br/>Movement]
+    end
+
+    A3 -.Environment Feedback.-> P1
+
+    style Perception fill:#e3f2fd
+    style Planning fill:#fff9c4
+    style Action fill:#f3e5f5

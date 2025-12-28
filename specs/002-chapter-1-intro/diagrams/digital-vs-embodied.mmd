@@ -1,0 +1,16 @@
+graph LR
+    subgraph Digital_AI[Digital AI]
+        D1[Abstract Data] --> D2[Symbolic Reasoning]
+        D2 --> D3[Prediction/Classification]
+        D3 -->|Output| D4[Digital Result]
+    end
+
+    subgraph Embodied_AI[Embodied AI]
+        E1[Sensors] --> E2[Real-time Processing]
+        E2 --> E3[Actuators]
+        E3 -->|Action| E4[Physical Change]
+        E4 -.Environment Feedback.-> E1
+    end
+
+    style Digital_AI fill:#e1f5ff
+    style Embodied_AI fill:#ffe1f5

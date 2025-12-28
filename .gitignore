@@ -1,0 +1,41 @@
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.bak
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# Build outputs
+dist/
+build/
+out/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.cache
+
+# Documentation project specific
+.docusaurus/
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Testing and coverage
+coverage/
+.nyc_output/
+*.lcov
